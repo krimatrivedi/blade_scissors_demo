@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blade & Scissors Salon</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="hero-section" id="hero">
+        <div class="hero-content">
+            <div class="logo-wrapper">
+                <img id="salon-logo" alt="Blade & Scissors Salon Logo" />
+            </div>
+            <h1 id="salon-name"></h1>
+            <p id="salon-tagline"></p>
+
+            <div class="hero-ctas">
+                <a href="#" id="whatsapp-cta" class="btn primary-btn" target="_blank">
+                    Book on WhatsApp
+                </a>
+                <a href="#" id="call-cta" class="btn secondary-btn">
+                    Call Now
+                </a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="about-us-section" id="about">
+            <div class="container">
+                <h2>About Us</h2>
+                <p id="about-description"></p>
+            </div>
+        </section>
+
+        <section class="services-section" id="services">
+            <div class="container">
+                <h2>Our Services</h2>
+                <div class="services-grid" id="services-grid">
+                    <!-- Services will be loaded here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <section class="why-choose-us-section" id="why-choose-us">
+            <div class="container">
+                <h2>Why Choose Us</h2>
+                <ul class="why-choose-us-list" id="why-choose-us-list">
+                    <!-- Why Choose Us points will be loaded here by JavaScript -->
+                </ul>
+            </div>
+        </section>
+
+        <section class="gallery-section" id="gallery">
+            <div class="container">
+                <h2>Gallery</h2>
+                <div class="gallery-grid" id="gallery-grid">
+                    <!-- Gallery images will be loaded here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <section class="location-contact-section" id="contact">
+            <div class="container">
+                <h2>Location & Contact</h2>
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> <span id="contact-address"></span></p>
+                    <p><i class="fas fa-phone"></i> <a href="#" id="contact-phone"></a></p>
+                    <p><i class="fab fa-whatsapp"></i> <a href="#" id="contact-whatsapp">WhatsApp</a></p>
+                    <p><i class="fas fa-clock"></i> <span id="contact-hours"></span></p>
+                    <p class="walk-ins">Walk-ins welcome!</p>
+                </div>
+                <div class="map-container">
+                    <!-- <iframe id="google-map"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.9385800000007!2d72.57970000000001!3d23.025790000000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e84f9f9f9f9f9%3A0x1234567890abcdef!2sXYZ%20Circle%2C%20Ahmedabad!5e0!3m2!1sen!2sin!4v1678901234567!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe> -->
+                    <iframe id="google-map"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.4084927220597!2d72.50513147477093!3d23.045480915473934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e9baa954757bd%3A0xd6d4ad83762fc57e!2sBlades%20%26%20Scissors%20salon%20%7C%20Luxury%20Salon%20%7C%20Ahmedabad!5e0!3m2!1sen!2sin!4v1765849497723!5m2!1sen!2sin" 
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <p class="landmark" id="contact-landmark"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p id="footer-salon-name"></p>
+            <p><a href="#" id="footer-phone"></a></p>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/_bladesnscissors_/?hl=en" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p id="copyright-text"></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
